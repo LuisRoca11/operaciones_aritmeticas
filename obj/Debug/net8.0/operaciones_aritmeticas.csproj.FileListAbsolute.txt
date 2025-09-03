@@ -1,0 +1,14 @@
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/bin/Debug/net8.0/operaciones_aritmeticas
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/bin/Debug/net8.0/operaciones_aritmeticas.deps.json
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/bin/Debug/net8.0/operaciones_aritmeticas.runtimeconfig.json
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/bin/Debug/net8.0/operaciones_aritmeticas.dll
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/bin/Debug/net8.0/operaciones_aritmeticas.pdb
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.GeneratedMSBuildEditorConfig.editorconfig
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.AssemblyInfoInputs.cache
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.AssemblyInfo.cs
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.csproj.CoreCompileInputs.cache
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.dll
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/refint/operaciones_aritmeticas.dll
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.pdb
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/operaciones_aritmeticas.genruntimeconfig.cache
+/home/luis/Documentos/CSharp/operaciones_aritmeticas/obj/Debug/net8.0/ref/operaciones_aritmeticas.dll
